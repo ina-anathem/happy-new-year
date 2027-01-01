@@ -4,12 +4,13 @@ const WORDS = {
   title: 'Happy New Year!',
   // the opening: what Ina says (wish), what Qwerty types ("<" is a backspace), and the button
   phone: [
-    { screen: 'typing', wish: "Hi, it's Ina. It may have been a while. I'm a terrible texter, and I'm sorry.", say: 'my human has been typing since march', button: 'Go on' },
+    { screen: 'typing', wish: "Hi, it's Ina. Sorry if it's been a while, I'm a terrible texter. It doesn't mean I don't care, or that I don't value you as a friend.", say: 'my human has been typing since march', button: 'Go on' },
     { screen: 'robots', wish: 'These days I read more messages from Claude and ChatGPT than from my friends. Bit dystopian.', say: 'great question! you are absolutely right! see. anyone can do it', button: 'Go on' },
     { screen: 'sent', wish: 'So here is one from an actual human: Happy New Year! I hope 2027 is really, really good to you.', say: 'it only took ten months', button: 'Any excuses?' },
+    { screen: 'sent', wish: "The honest one: work has been really stressful, and life often feels a bit overwhelming. Please don't take it personally, and please keep being my friend.", say: 'i can confirm. you are one of the good ones', button: 'Always' },
   ],
-  job: { wish: 'I have six. Then Qwerty has to go up there and swap the 6 for a 7.', say: 'wait. i have to do what', button: "Let's hear them" },
-  first: { wish: 'Six excuses, counting down. Press the 6.', say: 'six is as high as i can count' },
+  job: { wish: 'Besides that, I have six more: random obsessions and life events that kept me busy. Then Qwerty has to go up and swap the 6 for a 7.', say: 'wait. i have to do what', button: "Let's hear them" },
+  first: { wish: "So here are a few updates, if you haven't heard from me in a while. Press the 6.", say: 'six is as high as i can count' },
   // key to press, the excuse, what Qwerty types, which side the camera leans, where Qwerty sits: [row, offset from key] or a ride
   steps: [
     { key: '6', set: 'malta', side: 1, ride: 1, wish: 'Excuse 6: I moved to Malta for three months, for a startup accelerator.', say: 'i have seen the beach photos' },
